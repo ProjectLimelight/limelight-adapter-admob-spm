@@ -7,7 +7,7 @@ let package = Package(
     name: "LimelightSDKGoogleMobileAdsAdapter",
     defaultLocalization: "en",
     platforms: [
-        .iOS(.v12),
+        .iOS(.v15),
     ],
     products: [
         .library(
@@ -16,14 +16,14 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/Limelight/limelight-sdk-spm.git", .upToNextMajor(from: "1.0.0")),
+        .package(url: "https://github.com/ProjectLimelight/limelight-sdk-spm.git", .upToNextMajor(from: "1.4.20")),
         .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", .upToNextMajor(from: "13.0.0")),
     ],
     targets: [
         .binaryTarget(
             name: "LimelightSDKGoogleMobileAdsAdapter",
-            url: "https://limelight-sdk.s3.amazonaws.com/iOS/LimelightSDKGoogleMobileAdsAdapter/0.1.2/LimelightSDKGoogleMobileAdsAdapter.xcframework.zip",
-            checksum: "22e7896324d29d5056646d2975c8b8ccba54602ab1d7934ed58984daf4315c77",
+            url: "https://limelight-sdk.s3.amazonaws.com/iOS/LimelightSDKGoogleMobileAdsAdapter/1.4.20/LimelightSDKGoogleMobileAdsAdapter.xcframework.zip",
+            checksum: "6e1b8a7f4d3feec6ef267f23209f6b9bdd75d06b5b3190d1b8c74e06d03685dd",
         ),
         .target(
             name: "LimelightSDKGoogleMobileAdsAdapterResources",
